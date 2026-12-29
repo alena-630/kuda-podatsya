@@ -1,0 +1,502 @@
+{
+ "demo_opencalls/101": {
+  "is_open_call": true,
+  "organizer": "Галерея «Северный свет»",
+  "summary": "Групповая выставка о времени и длинной выдержке",
+  "category": "выставка",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "фотография",
+   "видео и кино"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Москва, Россия",
+  "gives": "печать и монтаж работ",
+  "apply_url": "https://example.org/severny-svet/open-call"
+ },
+ "demo_artnews/55": {
+  "is_open_call": true,
+  "organizer": "Галерея «Северный свет»",
+  "summary": "Прием заявок на участие в выставке «Медленный свет»",
+  "category": "выставка",
+  "open_ended": false,
+  "fee": "",
+  "media": [
+   "фотография",
+   "видео и кино"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "",
+  "place": "",
+  "gives": "участие в выставке",
+  "apply_url": "https://example.org/severny-svet/open-call?from=artnews"
+ },
+ "demo_opencalls/102": {
+  "is_open_call": true,
+  "organizer": "Дом у воды",
+  "summary": "Весенний заезд в резиденции с проживанием, мастерской и бюджетом на материалы",
+  "category": "резиденция",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "все медиумы"
+  ],
+  "audience": [
+   "художники",
+   "кураторы"
+  ],
+  "scope": "ru",
+  "place": "Петрозаводск, Россия",
+  "gives": "проживание, мастерская, бюджет на материалы",
+  "apply_url": "https://example.org/dom-u-vody/apply"
+ },
+ "demo_artnews/56": {
+  "is_open_call": true,
+  "organizer": "мастерская печатной графики «Оттиск»",
+  "summary": "Приём заявок на участие в ярмарке графики",
+  "category": "ярмарка",
+  "open_ended": false,
+  "fee": "платно, 6 000 ₽",
+  "media": [
+   "графика"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Санкт-Петербург, Россия",
+  "gives": "место за столом на ярмарке",
+  "apply_url": "https://example.org/list-fair"
+ },
+ "demo_opencalls/103": {
+  "is_open_call": true,
+  "organizer": "Фонд «Третье поле»",
+  "summary": "Грант на производство новых работ для художников и коллективов",
+  "category": "грант или стипендия",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "инсталляция",
+   "скульптура и объект",
+   "цифровое и медиаискусство"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "",
+  "gives": "150 000 ₽ на проект",
+  "apply_url": "https://example.org/tretie-pole/grant"
+ },
+ "demo_grants/12": {
+  "is_open_call": true,
+  "organizer": "фонд «Третье поле»",
+  "summary": "Грант на создание новой работы",
+  "category": "грант или стипендия",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "инсталляция",
+   "скульптура и объект",
+   "цифровое и медиаискусство"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "",
+  "place": "",
+  "gives": "150 000 ₽ на новую работу",
+  "apply_url": "https://example.org/tretie-pole/grant"
+ },
+ "demo_photo/7": {
+  "is_open_call": true,
+  "organizer": "Школа фотографии «Фокус»",
+  "summary": "Премия для молодых фотографов до 30 лет с денежным призом и персональной выставкой",
+  "category": "премия",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "фотография"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Казань, Россия",
+  "gives": "100 000 ₽, персональная выставка, публикация в каталоге",
+  "apply_url": "https://example.org/pervyi-kadr"
+ },
+ "demo_opencalls/104": {
+  "is_open_call": true,
+  "organizer": "Harbour Studios",
+  "summary": "Резиденция для саунд-художников и медиахудожников с проживанием и стипендией",
+  "category": "резиденция",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "звук",
+   "цифровое и медиаискусство"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "intl",
+  "place": "Роттердам, Нидерланды",
+  "gives": "стипендия 1 200 евро в месяц, жильё и студия, участие в открытых студиях",
+  "apply_url": "https://example.org/harbour-studios/residency"
+ },
+ "demo_galleries/31": {
+  "is_open_call": true,
+  "organizer": "Галерея «Параллель»",
+  "summary": "Прием портфолио художников для участия в совместных проектах",
+  "category": "другое",
+  "open_ended": true,
+  "fee": "бесплатно",
+  "media": [
+   "живопись",
+   "графика"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Екатеринбург, Россия",
+  "gives": "участие в совместных проектах",
+  "apply_url": "open@parallel.example.org"
+ },
+ "demo_artnews/57": {
+  "is_open_call": true,
+  "organizer": "Журнал «Поля»",
+  "summary": "Сбор материалов для номера о границах: эссе, графические серии и фотопроекты",
+  "category": "публикация",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "графика",
+   "фотография",
+   "текст и литература"
+  ],
+  "audience": [
+   "художники",
+   "исследователи и критики"
+  ],
+  "scope": "ru",
+  "place": "",
+  "gives": "публикация в печатном номере и гонорар",
+  "apply_url": "https://example.org/polya/issue"
+ },
+ "demo_opencalls/99": {
+  "is_open_call": true,
+  "organizer": "Центр современного искусства «Цех»",
+  "summary": "Выставка на тему труда и отдыха",
+  "category": "выставка",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "живопись",
+   "инсталляция",
+   "видео и кино"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Нижний Новгород, Россия",
+  "gives": "участие в выставке",
+  "apply_url": "https://example.org/tseh/after-shift"
+ },
+ "demo_opencalls/105": {
+  "is_open_call": true,
+  "organizer": "Городские практики",
+  "summary": "Поиск проектов паблик-арта и росписей для городских дворов Самары",
+  "category": "фестиваль",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "паблик-арт"
+  ],
+  "audience": [
+   "художники",
+   "дизайнеры и архитекторы"
+  ],
+  "scope": "ru",
+  "place": "Самара, Россия",
+  "gives": "гонорар 80 000 ₽ и бюджет на производство",
+  "apply_url": "https://example.org/dvor-fest"
+ },
+ "demo_curators/18": {
+  "is_open_call": true,
+  "organizer": "Музей современного искусства «Башня»",
+  "summary": "Двухнедельная лаборатория с лекциями и наставничеством для молодых кураторов",
+  "category": "другое",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [],
+  "audience": [
+   "кураторы"
+  ],
+  "scope": "ru",
+  "place": "Екатеринбург, Россия",
+  "gives": "лекции, работа с наставником, защита проекта, возможность показать выставку",
+  "apply_url": "https://example.org/bashnya/lab"
+ },
+ "demo_opencalls/106": {
+  "is_open_call": false,
+  "organizer": "",
+  "summary": "Обучающий курс по подготовке портфолио, стейтмента и писем кураторам",
+  "category": "обучение",
+  "open_ended": false,
+  "fee": "платно, 12 000 ₽",
+  "media": [],
+  "audience": [
+   "художники"
+  ],
+  "scope": "",
+  "place": "",
+  "gives": "навыки подготовки портфолио, стейтмента и писем куратору",
+  "apply_url": "https://example.org/course"
+ },
+ "demo_opencalls/107": {
+  "is_open_call": true,
+  "organizer": "галерея «Угол»",
+  "summary": "Выставка работ о дневном сне, паузе и скуке",
+  "category": "выставка",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "живопись",
+   "графика",
+   "текстиль"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Новосибирск, Россия",
+  "gives": "участие в выставке, доставка работ за счет галереи",
+  "apply_url": "https://example.org/ugol/quiet-hour"
+ },
+ "demo_photo/8": {
+  "is_open_call": true,
+  "organizer": "фонд «Балтийский берег»",
+  "summary": "Приём документальных и художественных серий, а также фотокниг для участия в фестивале",
+  "category": "фестиваль",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "фотография"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Калининград, Россия",
+  "gives": "оплата печати и дороги",
+  "apply_url": "https://example.org/long-day"
+ },
+ "demo_grants/13": {
+  "is_open_call": true,
+  "organizer": "Мастерские «Завод»",
+  "summary": "Стипендия для молодых художников с предоставлением рабочего места и ежемесячной выплаты",
+  "category": "грант или стипендия",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "все медиумы"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Пермь, Россия",
+  "gives": "стипендия 40 000 ₽ в месяц, рабочее место, участие в выставке",
+  "apply_url": "https://example.org/zavod/stipend"
+ },
+ "demo_opencalls/108": {
+  "is_open_call": true,
+  "organizer": "Издательство «Третья полка»",
+  "summary": "Конкурс плаката к книжному фестивалю с денежными призами и печатью работ",
+  "category": "конкурс",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "графика"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "",
+  "gives": "50 000 ₽ и печать плакатов",
+  "apply_url": "https://example.org/gorod-chitaet"
+ },
+ "demo_curators/19": {
+  "is_open_call": true,
+  "organizer": "Галерея «Мост»",
+  "summary": "Прием заявок на кураторские проекты в малом зале галереи",
+  "category": "выставка",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [],
+  "audience": [
+   "кураторы"
+  ],
+  "scope": "ru",
+  "place": "Казань, Россия",
+  "gives": "бюджет на производство 120 000 ₽ и гонорар куратору",
+  "apply_url": "https://example.org/most/curators"
+ },
+ "demo_opencalls/109": {
+  "is_open_call": true,
+  "organizer": "Night Screen",
+  "summary": "Прием видеоработ для показа на открытых экранах в Белграде",
+  "category": "фестиваль",
+  "open_ended": false,
+  "fee": "платно, 10 евро",
+  "media": [
+   "видео и кино"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "intl",
+  "place": "Белград, Сербия",
+  "gives": "оплата 200 евро за показ",
+  "apply_url": "https://example.org/night-screen"
+ },
+ "demo_artnews/59": {
+  "is_open_call": true,
+  "organizer": "арт-пространство «Склад № 3»",
+  "summary": "Ярмарка молодого искусства для художников без галереи",
+  "category": "ярмарка",
+  "open_ended": false,
+  "fee": "платно, 9 000 ₽",
+  "media": [
+   "живопись",
+   "графика",
+   "скульптура и объект",
+   "фотография"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Москва, Россия",
+  "gives": "стенд на ярмарке",
+  "apply_url": "https://example.org/pervyi-ryad"
+ },
+ "demo_opencalls/110": {
+  "is_open_call": true,
+  "organizer": "Центр современной культуры «Станция»",
+  "summary": "Резиденция для исследователей и художников, работающих с темой моря и порта",
+  "category": "резиденция",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [],
+  "audience": [
+   "художники",
+   "исследователи и критики"
+  ],
+  "scope": "ru",
+  "place": "Владивосток, Россия",
+  "gives": "оплата дороги, жилья и 60 000 ₽ на проект",
+  "apply_url": "https://example.org/stantsiya/residency"
+ },
+ "demo_artnews/60": {
+  "is_open_call": true,
+  "organizer": "Издательство «Скрепка»",
+  "summary": "Прием текстов и эскизов для третьего выпуска альманаха о незаконченных работах",
+  "category": "публикация",
+  "open_ended": false,
+  "fee": "бесплатно",
+  "media": [
+   "текст",
+   "графика"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "",
+  "gives": "три экземпляра выпуска",
+  "apply_url": "https://example.org/chernovik"
+ },
+ "demo_galleries/33": {
+  "is_open_call": true,
+  "organizer": "Арт-пространство «Склад № 3»",
+  "summary": "Прием заявок на персональные и групповые выставочные проекты",
+  "category": "выставка",
+  "open_ended": true,
+  "fee": "бесплатно",
+  "media": [
+   "все медиумы"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Москва, Россия",
+  "gives": "возможность проведения персональной или групповой выставки",
+  "apply_url": "projects@sklad3.example.org"
+ },
+ "demo_opencalls/111": {
+  "is_open_call": true,
+  "organizer": "Школа новых медиа «Сигнал»",
+  "summary": "Лаборатория звука: полевая запись, многоканальный звук и создание звуковой инсталляции",
+  "category": "другое",
+  "open_ended": false,
+  "fee": "платно, 15 000 ₽",
+  "media": [
+   "звук",
+   "инсталляция"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "ru",
+  "place": "Санкт-Петербург, Россия",
+  "gives": "обучение и создание звуковой инсталляции",
+  "apply_url": "https://example.org/signal/echo-lab"
+ },
+ "demo_artnews/61": {
+  "is_open_call": true,
+  "organizer": "Станция",
+  "summary": "Резиденция для художников и исследователей на тему моря и порта",
+  "category": "резиденция",
+  "open_ended": false,
+  "fee": "",
+  "media": [],
+  "audience": [
+   "художники",
+   "исследователи и критики"
+  ],
+  "scope": "ru",
+  "place": "Владивосток, Россия",
+  "gives": "месяц работы, оплата дороги и жилья",
+  "apply_url": "https://example.org/stantsiya/residency"
+ },
+ "demo_photo/9": {
+  "is_open_call": false,
+  "organizer": "",
+  "summary": "Советы по оформлению заявок на фотоконкурсы: ошибки в сериях, подписях и форматах снимков",
+  "category": "другое",
+  "open_ended": false,
+  "fee": "",
+  "media": [
+   "фотография"
+  ],
+  "audience": [
+   "художники"
+  ],
+  "scope": "",
+  "place": "",
+  "gives": "",
+  "apply_url": ""
+ }
+}
